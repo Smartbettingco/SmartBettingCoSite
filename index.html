@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TMS Betting</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin: 0; padding: 20px; background: #1a1a1a; color: white; }
+        .container { max-width: 400px; margin: 50px auto; background: #333; padding: 30px; border-radius: 15px; }
+        button { background: #00cc00; color: white; border: none; padding: 15px 30px; margin: 10px; border-radius: 8px; cursor: pointer; font-size: 18px; }
+        button:hover { background: #00aa00; }
+        .no-btn { background: #ff3333; }
+        .no-btn:hover { background: #cc0000; }
+        .link-btn { display: block; background: #0088ff; padding: 18px; margin: 20px auto; border-radius: 10px; font-size: 20px; text-decoration: none; }
+        .link-btn:hover { background: #0066cc; }
+        .free { background: #00cc00 !important; }
+        .free:hover { background: #00aa00 !important; }
+        .props { background: #ff6600 !important; }
+        .props:hover { background: #cc5200 !important; }
+        .heavy { background: #b900ff !important; }
+        .heavy:hover { background: #9900cc !important; }
+    </style>
+</head>
+<body>
+
+    <!-- AGE VERIFICATION POPUP -->
+    <div id="agePopup" style="position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.95);display:flex;align-items:center;justify-content:center;z-index:9999;">
+        <div style="background:#222;padding:40px;border-radius:15px;max-width:90%;">
+            <h2 style="margin-top:0;">Age Verification</h2>
+            <p style="font-size:18px;">Are you over the age of 19?</p>
+            <button onclick="allowAccess()">YES</button>
+            <button class="no-btn" onclick="denyAccess()">NO</button>
+        </div>
+    </div>
+
+    <!-- MAIN PAGE -->
+    <div id="mainContent" style="display:none;">
+        <div class="container">
+            <h1>🔥 TMS BETTING 🔥</h1>
+            <p>Choose your play below</p>
+            
+            <a href="https://whop.com/trustmysystem/trustmysystem?a=tbc8799"   class="link-btn free" target="_blank">TMS FREE SPORTS BETS 🔒</a>
+            
+            <a href="https://whop.com/trustmysystem/tms-player-props?a=tbc8799"  class="link-btn props" target="_blank">TMS Player Props 📊</a>
+            
+            <a href="https://whop.com/trustmysystem/tms-plus?a=tbc8799"   class="link-btn heavy" target="_blank">TMS+ (Heavy Hitters) 💎</a>
+            
+            <a href="https://instagram.com/smartbettingco" class="link-btn" target="_blank">Follow on Instagram</a>
+            
+            <p style="font-size:12px;margin-top:40px;">Must be 19+. Gamble responsibly.</p>
+        </div>
+    </div>
+
+    <script>
+        function allowAccess() {
+            document.getElementById('agePopup').style.display = 'none';
+            document.getElementById('mainContent').style.display = 'block';
+        }
+        function denyAccess() {
+            window.location.href = 'https://www.google.com';
+        }
+    </script>
+</body>
+</html>
